@@ -1,0 +1,60 @@
+name: MossNostrKitExample
+
+options:
+  bundleIdPrefix: com.moss
+  deploymentTarget:
+    iOS: "15.0"
+
+packages:
+  MossNostrKit:
+    path: ..
+
+targets:
+  MossNostrKitExample:
+    type: application
+    platform: iOS
+    info:
+      path: MossNostrKitExample/Info.plist
+      properties:
+        NSAppTransportSecurity:
+          NSAllowsArbitraryLoads: true
+        NSLocalNetworkUsageDescription: Connect to a local Nostr Relay for development and testing.
+        UILaunchScreen: {}
+    sources:
+      - path: MossNostrKitExample
+    dependencies:
+      - package: MossNostrKit
+        product: MossNostrKit
+      - package: MossNostrKit
+        product: MossNostrKitRelay
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.moss.MossNostrKitExample
+        CURRENT_PROJECT_VERSION: 1
+        MARKETING_VERSION: 1.0
+        SWIFT_VERSION: 5.9
+        TARGETED_DEVICE_FAMILY: "1,2"
+
+  MossNostrKitExampleTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: MossNostrKitExampleTests
+    dependencies:
+      - target: MossNostrKitExample
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.moss.MossNostrKitExampleTests
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_VERSION: 5.9
+
+schemes:
+  MossNostrKitExample:
+    build:
+      targets:
+        MossNostrKitExample: all
+        MossNostrKitExampleTests:
+          - test
+    test:
+      targets:
+        - MossNostrKitExampleTests

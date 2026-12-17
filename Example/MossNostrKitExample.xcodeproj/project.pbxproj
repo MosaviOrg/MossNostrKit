@@ -1,0 +1,451 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		17D7E3A3CAA92130B2AFF030 /* MossNostrKitExampleApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 27CCE2450E757089F67DE373 /* MossNostrKitExampleApp.swift */; };
+		267FC6F8DDA1D81F59AE748F /* ExampleServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89D9F0C568E585FD83EE573C /* ExampleServiceTests.swift */; };
+		26D9AFCD92BCF23AA889C918 /* ExampleService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA1BA34B5E92D5E3AF101929 /* ExampleService.swift */; };
+		42962AF26B6A0B0DE70FB98E /* MossNostrKit in Frameworks */ = {isa = PBXBuildFile; productRef = D1E83BB62887C17B4BFBF7B9 /* MossNostrKit */; };
+		CF8B45FB8548513C26E96A48 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36A7C95EF9A6DC1BDF4D2271 /* ContentView.swift */; };
+		F2DC9D47F8F53369FC1DBED6 /* ExampleViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E7D8BFD2EFB060965B66826 /* ExampleViewModel.swift */; };
+		FA0821622FBBE1597F19F1B9 /* MossNostrKitRelay in Frameworks */ = {isa = PBXBuildFile; productRef = E11FCDF6B1EFE8F704E1CBA1 /* MossNostrKitRelay */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		536F29F021745027CAE93A54 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 32248523B3DCA8ECD97338D9 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 1AE111B4DDF37BDC8AE03599;
+			remoteInfo = MossNostrKitExample;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		05BE5F73F560ACF3FA6E3086 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		27CCE2450E757089F67DE373 /* MossNostrKitExampleApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MossNostrKitExampleApp.swift; sourceTree = "<group>"; };
+		2E7D8BFD2EFB060965B66826 /* ExampleViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExampleViewModel.swift; sourceTree = "<group>"; };
+		36A7C95EF9A6DC1BDF4D2271 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		52FE90E362D50F514B414E44 /* MossNostrKitExampleTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = MossNostrKitExampleTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		75B568E5282792FAE0A5E0EB /* MossNostrKit */ = {isa = PBXFileReference; lastKnownFileType = folder; name = MossNostrKit; path = ..; sourceTree = SOURCE_ROOT; };
+		89D9F0C568E585FD83EE573C /* ExampleServiceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExampleServiceTests.swift; sourceTree = "<group>"; };
+		AA1BA34B5E92D5E3AF101929 /* ExampleService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExampleService.swift; sourceTree = "<group>"; };
+		E220909EB4386BF3E37C8284 /* MossNostrKitExample.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = MossNostrKitExample.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		6A7A872F01665030E009FB44 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				42962AF26B6A0B0DE70FB98E /* MossNostrKit in Frameworks */,
+				FA0821622FBBE1597F19F1B9 /* MossNostrKitRelay in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0633BC3F96E9A169442E383D /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E220909EB4386BF3E37C8284 /* MossNostrKitExample.app */,
+				52FE90E362D50F514B414E44 /* MossNostrKitExampleTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		070AE68E10F1557A2F8D90BF /* MossNostrKitExample */ = {
+			isa = PBXGroup;
+			children = (
+				36A7C95EF9A6DC1BDF4D2271 /* ContentView.swift */,
+				AA1BA34B5E92D5E3AF101929 /* ExampleService.swift */,
+				2E7D8BFD2EFB060965B66826 /* ExampleViewModel.swift */,
+				05BE5F73F560ACF3FA6E3086 /* Info.plist */,
+				27CCE2450E757089F67DE373 /* MossNostrKitExampleApp.swift */,
+			);
+			path = MossNostrKitExample;
+			sourceTree = "<group>";
+		};
+		227CC92EDAC35C3781151FF8 /* Packages */ = {
+			isa = PBXGroup;
+			children = (
+				75B568E5282792FAE0A5E0EB /* MossNostrKit */,
+			);
+			name = Packages;
+			sourceTree = "<group>";
+		};
+		4D5A0523B4F9FFDB0183486F /* MossNostrKitExampleTests */ = {
+			isa = PBXGroup;
+			children = (
+				89D9F0C568E585FD83EE573C /* ExampleServiceTests.swift */,
+			);
+			path = MossNostrKitExampleTests;
+			sourceTree = "<group>";
+		};
+		67123FCFFC71389669182090 = {
+			isa = PBXGroup;
+			children = (
+				070AE68E10F1557A2F8D90BF /* MossNostrKitExample */,
+				4D5A0523B4F9FFDB0183486F /* MossNostrKitExampleTests */,
+				227CC92EDAC35C3781151FF8 /* Packages */,
+				0633BC3F96E9A169442E383D /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		1AE111B4DDF37BDC8AE03599 /* MossNostrKitExample */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 3E7E3BBE3A2EEC748332E80E /* Build configuration list for PBXNativeTarget "MossNostrKitExample" */;
+			buildPhases = (
+				2AE058997E091EA7E420740C /* Sources */,
+				6A7A872F01665030E009FB44 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MossNostrKitExample;
+			packageProductDependencies = (
+				D1E83BB62887C17B4BFBF7B9 /* MossNostrKit */,
+				E11FCDF6B1EFE8F704E1CBA1 /* MossNostrKitRelay */,
+			);
+			productName = MossNostrKitExample;
+			productReference = E220909EB4386BF3E37C8284 /* MossNostrKitExample.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D819B26A299BC46DDF72B1B5 /* MossNostrKitExampleTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 904B23A7B335982F34E55BB2 /* Build configuration list for PBXNativeTarget "MossNostrKitExampleTests" */;
+			buildPhases = (
+				A6AB391B4EAC75CB07504C0D /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				CBE3C5C5E1A9542809B5EEAF /* PBXTargetDependency */,
+			);
+			name = MossNostrKitExampleTests;
+			packageProductDependencies = (
+			);
+			productName = MossNostrKitExampleTests;
+			productReference = 52FE90E362D50F514B414E44 /* MossNostrKitExampleTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		32248523B3DCA8ECD97338D9 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = 8B9BF6DB443641E2A4AB9C97 /* Build configuration list for PBXProject "MossNostrKitExample" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 67123FCFFC71389669182090;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				2C79054956AE5B119D79F5AA /* XCLocalSwiftPackageReference ".." */,
+			);
+			preferredProjectObjectVersion = 54;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				1AE111B4DDF37BDC8AE03599 /* MossNostrKitExample */,
+				D819B26A299BC46DDF72B1B5 /* MossNostrKitExampleTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXSourcesBuildPhase section */
+		2AE058997E091EA7E420740C /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CF8B45FB8548513C26E96A48 /* ContentView.swift in Sources */,
+				26D9AFCD92BCF23AA889C918 /* ExampleService.swift in Sources */,
+				F2DC9D47F8F53369FC1DBED6 /* ExampleViewModel.swift in Sources */,
+				17D7E3A3CAA92130B2AFF030 /* MossNostrKitExampleApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A6AB391B4EAC75CB07504C0D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				267FC6F8DDA1D81F59AE748F /* ExampleServiceTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		CBE3C5C5E1A9542809B5EEAF /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 1AE111B4DDF37BDC8AE03599 /* MossNostrKitExample */;
+			targetProxy = 536F29F021745027CAE93A54 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0A235BC11951E0CAA9402743 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.moss.MossNostrKitExampleTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MossNostrKitExample.app/MossNostrKitExample";
+			};
+			name = Debug;
+		};
+		147E5AE981C55C3D48F4019F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		7F04C03D0F9AE35328171A5E /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = MossNostrKitExample/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.moss.MossNostrKitExample;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9C4DC46EA633CAEF1BB345EB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E2FB30741BEC2A12E7678D4A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				INFOPLIST_FILE = MossNostrKitExample/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.moss.MossNostrKitExample;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		ECDE507783FF98C8E1F9BA2B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.moss.MossNostrKitExampleTests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MossNostrKitExample.app/MossNostrKitExample";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		3E7E3BBE3A2EEC748332E80E /* Build configuration list for PBXNativeTarget "MossNostrKitExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7F04C03D0F9AE35328171A5E /* Debug */,
+				E2FB30741BEC2A12E7678D4A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		8B9BF6DB443641E2A4AB9C97 /* Build configuration list for PBXProject "MossNostrKitExample" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				147E5AE981C55C3D48F4019F /* Debug */,
+				9C4DC46EA633CAEF1BB345EB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		904B23A7B335982F34E55BB2 /* Build configuration list for PBXNativeTarget "MossNostrKitExampleTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0A235BC11951E0CAA9402743 /* Debug */,
+				ECDE507783FF98C8E1F9BA2B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		2C79054956AE5B119D79F5AA /* XCLocalSwiftPackageReference ".." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = ..;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D1E83BB62887C17B4BFBF7B9 /* MossNostrKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MossNostrKit;
+		};
+		E11FCDF6B1EFE8F704E1CBA1 /* MossNostrKitRelay */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = MossNostrKitRelay;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 32248523B3DCA8ECD97338D9 /* Project object */;
+}

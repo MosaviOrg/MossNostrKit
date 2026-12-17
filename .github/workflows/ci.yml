@@ -1,0 +1,73 @@
+name: Swift Package CI
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+env:
+  DEVELOPER_DIR: /Applications/Xcode_26.5.app/Contents/Developer
+
+jobs:
+  build-and-test:
+    name: Xcode 26.5 / Swift 6.3.2
+    runs-on: macos-26
+    timeout-minutes: 20
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Verify Xcode and Swift versions
+        shell: bash
+        run: |
+          xcodebuild -version
+          xcrun swift --version
+
+          xcode_version="$(xcodebuild -version | awk 'NR == 1 { print $2 }')"
+          if [[ "$xcode_version" != "26.5" ]]; then
+            echo "Expected Xcode 26.5, found $xcode_version" >&2
+            exit 1
+          fi
+
+          if ! xcrun swift --version | grep -Fq "Apple Swift version 6.3.2"; then
+            echo "Expected Apple Swift 6.3.2" >&2
+            exit 1
+          fi
+
+      - name: Build package
+        run: swift build
+
+      - name: Run core tests
+        run: swift test --filter MossNostrKitTests
+
+      - name: Run Relay tests
+        run: swift test --filter MossNostrKitRelayTests
+
+      - name: Run Example tests
+        shell: bash
+        run: |
+          destination_id="$(
+            xcrun simctl list devices available |
+              awk -F '[()]' '/iPhone/ { print $2; exit }'
+          )"
+
+          if [[ -z "$destination_id" ]]; then
+            echo "No available iPhone simulator was found." >&2
+            exit 1
+          fi
+
+          xcodebuild \
+            -project Example/MossNostrKitExample.xcodeproj \
+            -scheme MossNostrKitExample \
+            -destination "platform=iOS Simulator,id=$destination_id" \
+            -derivedDataPath DerivedData/Example \
+            test
